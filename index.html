@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jyo Art Gallery</title>
+</head>
+<body>
+  <div class="page">
+    <!-- HEADER -->
+    <header>
+      <div class="logo-group">
+        <div class="logo-main">
+          <span>J</span> Jyo Art Gallery
+        </div>
+        <div class="logo-sub">Pencil · Paint · Clay · Craft</div>
+      </div>
+      <div class="tagline">
+        Created by Jyothsna K<br />
+        Eluru · Andhra Pradesh
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Where <span>every style</span> of art finds a home.</h1>
+        <p>
+          From soft pencil portraits and mandala lines to colourful acrylic
+          paintings, clay miniatures and handmade thread bangles — this is my
+          collection of experiments and stories.
+        </p>
+        <div class="hero-highlight">
+          <span>●</span> Pick a category card below to see all artworks of that type.
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="hero-image">
+          <!-- YOUR HERO IMAGE -->
+          <img src="hero-tools.jpg" alt="Art tools and paints on a desk" />
+        </div>
+        <div class="hero-caption">
+          <span>Jyo’s Creative Desk</span>
+          <small>Pencils, brushes, colours & ideas ready to begin.</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIN SECTION (CATEGORIES + GALLERY) -->
+    <section class="main-section">
+      <div class="section-header">
+        <div>
+          <h2>Browse by Category</h2>
+        </div>
+        <p>Select a style to view only those artworks. Click “All Types” to see everything.</p>
+      </div>
+
+      <!-- CATEGORY CARDS -->
+      <div class="category-grid">
+        <div class="category-card active" data-category="all">
+          <div class="category-img"
+               style="background-image:url('hero-tools.jpg')"></div>
+          <div class="category-body">
+            <div class="category-title">All Types</div>
+            <div class="category-sub">Show every artwork together.</div>
+            <div class="category-tag"><span>●</span>Currently selected</div>
+          </div>
+        </div>
+
+        <div class="category-card" data-category="pencil">
+          <div class="category-img"
+               style="background-image:url('cover-pencil.jpg')"></div>
+          <div class="category-body">
+            <div class="category-title">Pencil Sketches</div>
+            <div class="category-sub">Portraits, nature scenes & concepts.</div>
+            <div class="category-tag"><span>✏️</span>Graphite & shading</div>
+          </div>
+        </div>
+
+        <div class="category-card" data-category="mandala">
+          <div class="category-img"
+               style="background-image:url('cover-mandala.jpg')"></div>
+          <div class="category-body">
+            <div class="category-title">Mandala & Pattern Art</div>
+            <div class="category-sub">Peacock feathers, motifs & details.</div>
+            <div class="category-tag"><span>🌀</span>Intricate lines</div>
+          </div>
+        </div>
+
+        <div class="category-card" data-category="pen">
+          <div class="category-img"
+               style="background-image:url('cover-pen.jpg')"></div>
+          <div class="category-body">
+            <div class="category-title">Pen / Ink Art</div>
+            <div class="category-sub">Bold contrast with clean strokes.</div>
+            <div class="category-tag"><span>🖊️</span>Black ink</div>
+          </div>
+        </div>
+
+        <div class="category-card" data-category="logo">
+          <div class="category-img"
+               style="background-image:url('cover-logo.jpg')"></div>
+          <div class="category-body">
+            <div class="category-title">Logos & Initials</div>
+            <div class="category-sub">Personal monograms & letter designs.</div>
+            <div class="category-tag"><span>🔤</span>Identity art</div>
+          </div>
+        </div>
+
+        <div class="category-card" data-category="clay">
+          <div class="category-img"
+               style="background-image:url('cover-clay.jpg')"></div>
+          <div class="category-body">
+            <div class="category-title">Clay Miniatures</div>
+            <div class="category-sub">Village scenes, wedding couples & more.</div>
+            <div class="category-tag"><span>🧱</span>Hand-modelled</div>
+          </div>
+        </div>
+
+        <div class="category-card" data-category="acrylic">
+          <div class="category-img"
+               style="background-image:url('cover-acrylic.jpg')"></div>
+          <div class="category-body">
+            <div class="category-title">Acrylic Paintings</div>
+            <div class="category-sub">Bold colours and textured strokes.</div>
+            <div class="category-tag"><span>🎨</span>Canvas & board</div>
+          </div>
+        </div>
+
+        <div class="category-card" data-category="watercolor">
+          <div class="category-img"
+               style="background-image:url('cover-watercolor.jpg')"></div>
+          <div class="category-body">
+            <div class="category-title">Watercolour / Soft Paints</div>
+            <div class="category-sub">Dreamy washes and blended shades.</div>
+            <div class="category-tag"><span>💧</span>Soft colour</div>
+          </div>
+        </div>
+
+        <div class="category-card" data-category="bangles">
+          <div class="category-img"
+               style="background-image:url('cover-bangles.jpg')"></div>
+          <div class="category-body">
+            <div class="category-title">Thread Bangles</div>
+            <div class="category-sub">Silk-thread jewellery & accessories.</div>
+            <div class="category-tag"><span>💍</span>Handmade sets</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- GALLERY -->
+      <div class="gallery-heading">Showing: <span id="current-category-label">All Types</span></div>
+
+      <section class="gallery-grid">
+        <!-- PENCIL SKETCHES -->
+        <article class="card" data-category="pencil">
+          <div class="card-img">
+            <img src="art-portrait-girl.jpg" alt="Pencil portrait of a girl" />
+            <span class="card-category">Pencil Sketch</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Soft Smile</h3>
+            <p class="card-desc">
+              Detailed portrait drawing with expressive eyes, flowing hair and delicate jewellery.
+            </p>
+            <p class="card-meta">Graphite on paper</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="pencil">
+          <div class="card-img">
+            <img src="art-two-portraits.jpg" alt="Pencil sketch of two people" />
+            <span class="card-category">Pencil Portrait</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Together</h3>
+            <p class="card-desc">
+              A warm double portrait capturing a close bond and happy smiles.
+            </p>
+            <p class="card-meta">Graphite on paper</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="pencil">
+          <div class="card-img">
+            <img src="art-moonlit-stream.jpg" alt="Moonlit stream landscape sketch" />
+            <span class="card-category">Landscape Sketch</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Moonlit Stream</h3>
+            <p class="card-desc">
+              A quiet village night with stones in the water and a soft glowing moon.
+            </p>
+            <p class="card-meta">Pencil sketch</p>
+          </div>
+        </article>
+
+        <!-- MANDALA / PATTERN ART -->
+        <article class="card" data-category="mandala">
+          <div class="card-img">
+            <img src="art-peacock-feather-ink.jpg" alt="Peacock feather mandala" />
+            <span class="card-category">Mandala Motif</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Peacock Feather & Pot</h3>
+            <p class="card-desc">
+              A feather packed with henna-style designs, paired with a festive pot.
+            </p>
+            <p class="card-meta">Black ink</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="mandala">
+          <div class="card-img">
+            <img src="art-peacock-mandala.jpg" alt="Decorative peacock mandala" />
+            <span class="card-category">Mandala Motif</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Dancing Peacock</h3>
+            <p class="card-desc">
+              A stylised peacock framed by floral mandala patterns and flowing leaves.
+            </p>
+            <p class="card-meta">Ink on paper</p>
+          </div>
+        </article>
+
+        <!-- PEN / INK ART -->
+        <article class="card" data-category="pen">
+          <div class="card-img">
+            <img src="art-half-butterfly.jpg" alt="Half butterfly half floral ink art" />
+            <span class="card-category">Ink Art</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Two Halves</h3>
+            <p class="card-desc">
+              One solid butterfly wing and one made of flowers, showing contrast and balance.
+            </p>
+            <p class="card-meta">Black ink on coloured paper</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="pen">
+          <div class="card-img">
+            <img src="art-lightbulb-flowers.jpg" alt="Ink and pencil floral lightbulb" />
+            <span class="card-category">Concept Sketch</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Ideas in Bloom</h3>
+            <p class="card-desc">
+              Flowers growing from a lightbulb with a butterfly in the centre, symbolising bright ideas.
+            </p>
+            <p class="card-meta">Ink & pencil</p>
+          </div>
+        </article>
+
+        <!-- LOGO / INITIAL -->
+        <article class="card" data-category="logo">
+          <div class="card-img">
+            <img src="art-vj-logo-gold.jpg" alt="VJ logo on golden texture" />
+            <span class="card-category">Logo / Initial</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">VJ Signature Edition</h3>
+            <p class="card-desc">
+              Bold monogram artwork representing personal branding and identity.
+            </p>
+            <p class="card-meta">Ink on textured background</p>
+          </div>
+        </article>
+
+        <!-- CLAY MINIATURES -->
+        <article class="card" data-category="clay">
+          <div class="card-img">
+            <img src="art-clay-farmer.jpg" alt="Clay model of village farmer" />
+            <span class="card-category">Clay Miniature</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Village Farmer</h3>
+            <p class="card-desc">
+              Handmade clay miniature of a farmer guiding two oxen across green fields.
+            </p>
+            <p class="card-meta">Air-dry clay · Mini model</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="clay">
+          <div class="card-img">
+            <img src="art-clay-wedding.jpg" alt="Clay wedding couple miniature" />
+            <span class="card-category">Clay Couple</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Wedding Miniature</h3>
+            <p class="card-desc">
+              Colourful bride and groom created in clay, celebrating special moments.
+            </p>
+            <p class="card-meta">Handcrafted figurines</p>
+          </div>
+        </article>
+
+        <!-- ACRYLIC PAINTINGS -->
+        <article class="card" data-category="acrylic">
+          <div class="card-img">
+            <img src="art-sunflower-painting.jpg" alt="Acrylic sunflower painting" />
+            <span class="card-category">Acrylic Painting</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Sunflower Duo</h3>
+            <p class="card-desc">
+              Two bright sunflowers with layered petals and curling stems.
+            </p>
+            <p class="card-meta">Acrylic on board</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="acrylic">
+          <div class="card-img">
+            <img src="art-crimson-flowers.jpg" alt="Crimson floral acrylic painting" />
+            <span class="card-category">Acrylic Painting</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Crimson Blooms</h3>
+            <p class="card-desc">
+              Deep red flowers glowing gently against a dark background.
+            </p>
+            <p class="card-meta">Acrylic on paper</p>
+          </div>
+        </article>
+
+        <!-- WATERCOLOR / SOFT PAINTS -->
+        <article class="card" data-category="watercolor">
+          <div class="card-img">
+            <img src="art-eye-landscape.jpg" alt="Eye with landscape painting" />
+            <span class="card-category">Concept Painting</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">World in an Eye</h3>
+            <p class="card-desc">
+              A bridge, moon and trees hidden inside the curve of a painted eye.
+            </p>
+            <p class="card-meta">Acrylic / soft paints</p>
+          </div>
+        </article>
+
+        <!-- THREAD BANGLES -->
+        <article class="card" data-category="bangles">
+          <div class="card-img">
+            <img src="art-silk-bangles-pink.jpg" alt="Pink silk thread bangles" />
+            <span class="card-category">Thread Bangles</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Classic Pink Sparkle</h3>
+            <p class="card-desc">
+              Rich pink silk-thread bangles decorated with mirrors and stones.
+            </p>
+            <p class="card-meta">Handmade jewellery</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="bangles">
+          <div class="card-img">
+            <img src="art-silk-bangles-blue-gold.jpg" alt="Blue and gold thread bangles" />
+            <span class="card-category">Thread Bangles</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Royal Blue Charm</h3>
+            <p class="card-desc">
+              Deep blue and gold bangles with crystals and pearl clusters.
+            </p>
+            <p class="card-meta">Silk thread · Stones</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="bangles">
+          <div class="card-img">
+            <img src="art-silk-bangles-purple-pink.jpg" alt="Purple and pink bangles" />
+            <span class="card-category">Thread Bangles</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Vibrant Duo</h3>
+            <p class="card-desc">
+              A bright mix of purple and pink bangles with stone and kundan work.
+            </p>
+            <p class="card-meta">Handcrafted set</p>
+          </div>
+        </article>
+
+      </section>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Jyo Art Gallery · All artworks by Jyothsna K
+    </footer>
+  </div>
+
+  <script>
+    // year
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    const categoryCards = document.querySelectorAll(".category-card");
+    const cards = document.querySelectorAll(".card");
+    const label = document.getElementById("current-category-label");
+
+    categoryCards.forEach((card) => {
+      card.addEventListener("click", () => {
+        // active state
+        categoryCards.forEach((c) => c.classList.remove("active"));
+        card.classList.add("active");
+
+        const filter = card.dataset.category;
+        label.textContent =
+          filter === "all"
+            ? "All Types"
+            : card.querySelector(".category-title").textContent;
+
+        // show / hide artworks
+        cards.forEach((art) => {
+          const cat = art.dataset.category;
+          if (filter === "all" || cat === filter) {
+            art.classList.remove("hidden");
+          } else {
+            art.classList.add("hidden");
+          }
+        });
+      });
+    });
+  </script>plplrfl
+</body>
+</html>
